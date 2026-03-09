@@ -4,6 +4,7 @@ from .plotting import my_plot_mode
 from .modes import get_TETM, guided_modes, slice_mode, mode_overlap, propagate_modes
 from .geometry import waveguide, waveguide_array, waveguide_Array
 from .eme import MMI_EME, DC_EME
+from .waveguide_uniform import WaveguideUniformGrid
 
 __all__ = [
     "my_plot_mode",
@@ -15,6 +16,7 @@ __all__ = [
     "waveguide",
     "waveguide_array",
     "waveguide_Array",
+    "WaveguideUniformGrid",
     "MMI_EME",
     "DC_EME",
 ]
