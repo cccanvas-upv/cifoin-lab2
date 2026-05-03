@@ -8,4 +8,11 @@ wheels/
 
 # Virtual environments
 .venv
-.cache
+.cache.venv/
+__pycache__/
+*.pyc
+.venv/
+.cache/
+.cache_shallow/
+__pycache__/
+*.pyc
