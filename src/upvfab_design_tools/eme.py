@@ -25,6 +25,7 @@ class MMI_EME:
         OUT_WVG_positions=(-1, 1),
         power_IN=(1, 0),
         wg_width=1.0,
+        wg_thickness=0.3,
         wg_num_modes=2,
         MMI_width=6.0,
         MMI_num_modes=20,
@@ -103,6 +104,9 @@ class MMI_EME:
 
         self.MMI_modes, self.MMI_basis = waveguide(
             wg_width=self.MMI_width,
+            wg_thickness=self.wg_thickness,
+            mat_core=self.mat_core,
+            mat_cladd=self.mat_cladd,
             wvl=self.wvl,
             num_modes=self.MMI_num_modes,
             XY=self.XY,
